@@ -10,6 +10,7 @@
 - React with AWS Amplify
 - DynamoDB with AppSync GraphQL
 - External API's (Example: LLM/SLM for classification and information extraction and explorations/insights
+- Spline for 3D rendering and interaction
 
 ### Repository Structure
 - `src/`: Source files of the website.
